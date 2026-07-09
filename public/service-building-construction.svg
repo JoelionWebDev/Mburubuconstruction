@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <rect x="0" y="600" width="1200" height="200" fill="#0c0a09"/>
+  <!-- Ground line -->
+  <rect x="0" y="590" width="1200" height="10" fill="#292524"/>
+  <!-- Main building frame -->
+  <rect x="350" y="280" width="400" height="310" fill="#1e293b" rx="2"/>
+  <!-- Scaffolding structure -->
+  <line x1="340" y1="280" x2="340" y2="590" stroke="#f59e0b" stroke-width="3" opacity="0.4"/>
+  <line x1="760" y1="280" x2="760" y2="590" stroke="#f59e0b" stroke-width="3" opacity="0.4"/>
+  <line x1="340" y1="330" x2="760" y2="330" stroke="#f59e0b" stroke-width="2.5" opacity="0.3"/>
+  <line x1="340" y1="390" x2="760" y2="390" stroke="#f59e0b" stroke-width="2.5" opacity="0.3"/>
+  <line x1="340" y1="450" x2="760" y2="450" stroke="#f59e0b" stroke-width="2.5" opacity="0.3"/>
+  <line x1="340" y1="510" x2="760" y2="510" stroke="#f59e0b" stroke-width="2.5" opacity="0.3"/>
+  <line x1="340" y1="570" x2="760" y2="570" stroke="#f59e0b" stroke-width="2.5" opacity="0.3"/>
+  <!-- Scaffolding verticals -->
+  <line x1="440" y1="280" x2="440" y2="590" stroke="#f59e0b" stroke-width="1.5" opacity="0.2"/>
+  <line x1="550" y1="280" x2="550" y2="590" stroke="#f59e0b" stroke-width="1.5" opacity="0.2"/>
+  <line x1="660" y1="280" x2="660" y2="590" stroke="#f59e0b" stroke-width="1.5" opacity="0.2"/>
+  <!-- Completed sections with glass -->
+  <rect x="360" y="280" width="380" height="50" fill="#334155"/>
+  <rect x="365" y="285" width="55" height="40" fill="url(#glass)" opacity="0.4" rx="1"/>
+  <rect x="430" y="285" width="55" height="40" fill="url(#glass)" opacity="0.3" rx="1"/>
+  <rect x="495" y="285" width="55" height="40" fill="url(#glass)" opacity="0.5" rx="1"/>
+  <rect x="560" y="285" width="55" height="40" fill="url(#glass)" opacity="0.3" rx="1"/>
+  <rect x="625" y="285" width="55" height="40" fill="url(#glass)" opacity="0.4" rx="1"/>
+  <rect x="690" y="285" width="50" height="40" fill="url(#glass)" opacity="0.3" rx="1"/>
+  <!-- Upper incomplete section -->
+  <rect x="360" y="200" width="120" height="80" fill="#334155"/>
+  <rect x="370" y="210" width="26" height="30" fill="url(#glass)" opacity="0.4" rx="1"/>
+  <rect x="406" y="210" width="26" height="30" fill="url(#glass)" opacity="0.3" rx="1"/>
+  <rect x="442" y="210" width="28" height="30" fill="url(#glass)" opacity="0.5" rx="1"/>
+  <!-- Rebar sticking up -->
+  <line x1="480" y1="200" x2="480" y2="170" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="500" y1="200" x2="500" y2="175" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="520" y1="200" x2="520" y2="165" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="540" y1="200" x2="540" y2="180" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="560" y1="200" x2="560" y2="170" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+  <!-- Crane -->
+  <rect x="780" y="100" width="6" height="500" fill="#64748b"/>
+  <rect x="750" y="95" width="66" height="8" fill="#94a3b8" rx="2"/>
+  <rect x="750" y="95" width="66" height="3" fill="#f59e0b" opacity="0.5"/>
+  <rect x="750" y="100" width="4" height="50" fill="#94a3b8"/>
+  <line x1="750" y1="95" x2="783" y2="150" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Crane lift line -->
+  <line x1="760" y1="100" x2="760" y2="250" stroke="#475569" stroke-width="2"/>
+  <rect x="740" y="250" width="40" height="15" fill="#f59e0b" rx="2"/>
+  <!-- Concrete truck -->
+  <rect x="900" y="550" width="80" height="35" fill="#292524" rx="3"/>
+  <circle cx="920" cy="590" r="14" fill="#1c1917" stroke="#44403c" stroke-width="2"/>
+  <circle cx="965" cy="590" r="14" fill="#1c1917" stroke="#44403c" stroke-width="2"/>
+  <rect x="910" y="530" width="40" height="20" fill="#44403c" rx="4"/>
+  <ellipse cx="930" cy="530" rx="20" ry="8" fill="#f59e0b" opacity="0.6"/>
+  <!-- Construction barrier -->
+  <rect x="150" y="560" width="30" height="30" fill="#f59e0b" opacity="0.8"/>
+  <rect x="150" y="580" width="30" height="10" fill="#1e293b"/>
+  <rect x="200" y="560" width="30" height="30" fill="#1e293b"/>
+  <rect x="200" y="580" width="30" height="10" fill="#f59e0b" opacity="0.8"/>
+  <rect x="250" y="560" width="30" height="30" fill="#f59e0b" opacity="0.8"/>
+  <rect x="250" y="580" width="30" height="10" fill="#1e293b"/>
+  <!-- Dust effect -->
+  <ellipse cx="550" cy="590" rx="200" ry="15" fill="#64748b" opacity="0.1"/>
+</svg>

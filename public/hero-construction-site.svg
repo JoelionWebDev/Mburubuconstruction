@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="40%" stop-color="#1e293b"/>
+      <stop offset="70%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="buildGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="craneGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#skyGrad)"/>
+  <circle cx="900" cy="350" r="80" fill="url(#sunGrad)" opacity="0.8" filter="url(#glow)"/>
+  <ellipse cx="900" cy="350" rx="140" ry="40" fill="#fbbf24" opacity="0.15"/>
+  <ellipse cx="900" cy="350" rx="200" ry="60" fill="#f59e0b" opacity="0.08"/>
+  <rect x="0" y="600" width="1200" height="200" fill="#0f172a"/>
+  <rect x="0" y="580" width="1200" height="20" fill="#1e293b"/>
+  <!-- Building 1 - left -->
+  <rect x="100" y="300" width="120" height="300" fill="url(#buildGrad)" rx="2"/>
+  <rect x="108" y="310" width="22" height="30" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="136" y="310" width="22" height="30" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <rect x="164" y="310" width="22" height="30" fill="#fbbf24" opacity="0.2" rx="1"/>
+  <rect x="108" y="350" width="22" height="30" fill="#fbbf24" opacity="0.4" rx="1"/>
+  <rect x="136" y="350" width="22" height="30" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="164" y="350" width="22" height="30" fill="#fbbf24" opacity="0.6" rx="1"/>
+  <rect x="108" y="390" width="22" height="30" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <rect x="136" y="390" width="22" height="30" fill="#fbbf24" opacity="0.2" rx="1"/>
+  <rect x="164" y="390" width="22" height="30" fill="#fbbf24" opacity="0.4" rx="1"/>
+  <rect x="108" y="430" width="22" height="30" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="136" y="430" width="22" height="30" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <rect x="164" y="430" width="22" height="30" fill="#fbbf24" opacity="0.2" rx="1"/>
+  <rect x="108" y="470" width="22" height="30" fill="#fbbf24" opacity="0.6" rx="1"/>
+  <rect x="136" y="470" width="22" height="30" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="164" y="470" width="22" height="30" fill="#fbbf24" opacity="0.4" rx="1"/>
+  <!-- Building 2 - center tall -->
+  <rect x="300" y="200" width="140" height="400" fill="#334155" rx="2"/>
+  <rect x="310" y="215" width="26" height="35" fill="#fbbf24" opacity="0.4" rx="1"/>
+  <rect x="346" y="215" width="26" height="35" fill="#fbbf24" opacity="0.6" rx="1"/>
+  <rect x="382" y="215" width="26" height="35" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="310" y="260" width="26" height="35" fill="#fbbf24" opacity="0.2" rx="1"/>
+  <rect x="346" y="260" width="26" height="35" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <rect x="382" y="260" width="26" height="35" fill="#fbbf24" opacity="0.4" rx="1"/>
+  <rect x="310" y="305" width="26" height="35" fill="#fbbf24" opacity="0.6" rx="1"/>
+  <rect x="346" y="305" width="26" height="35" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="382" y="305" width="26" height="35" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <rect x="310" y="350" width="26" height="35" fill="#fbbf24" opacity="0.4" rx="1"/>
+  <rect x="346" y="350" width="26" height="35" fill="#fbbf24" opacity="0.2" rx="1"/>
+  <rect x="382" y="350" width="26" height="35" fill="#fbbf24" opacity="0.6" rx="1"/>
+  <rect x="310" y="395" width="26" height="35" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="346" y="395" width="26" height="35" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <rect x="382" y="395" width="26" height="35" fill="#fbbf24" opacity="0.4" rx="1"/>
+  <rect x="310" y="440" width="26" height="35" fill="#fbbf24" opacity="0.6" rx="1"/>
+  <rect x="346" y="440" width="26" height="35" fill="#fbbf24" opacity="0.2" rx="1"/>
+  <rect x="382" y="440" width="26" height="35" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <!-- Building 3 - right -->
+  <rect x="540" y="350" width="130" height="250" fill="#1e293b" rx="2"/>
+  <rect x="550" y="360" width="24" height="28" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <rect x="582" y="360" width="24" height="28" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="614" y="360" width="24" height="28" fill="#fbbf24" opacity="0.6" rx="1"/>
+  <rect x="550" y="398" width="24" height="28" fill="#fbbf24" opacity="0.2" rx="1"/>
+  <rect x="582" y="398" width="24" height="28" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <rect x="614" y="398" width="24" height="28" fill="#fbbf24" opacity="0.4" rx="1"/>
+  <rect x="550" y="436" width="24" height="28" fill="#fbbf24" opacity="0.6" rx="1"/>
+  <rect x="582" y="436" width="24" height="28" fill="#fbbf24" opacity="0.3" rx="1"/>
+  <rect x="614" y="436" width="24" height="28" fill="#fbbf24" opacity="0.5" rx="1"/>
+  <!-- Crane left -->
+  <rect x="240" y="120" width="6" height="480" fill="#64748b"/>
+  <rect x="215" y="115" width="56" height="8" fill="#94a3b8" rx="2"/>
+  <rect x="215" y="115" width="56" height="4" fill="#fbbf24" opacity="0.4"/>
+  <rect x="215" y="120" width="4" height="40" fill="#94a3b8"/>
+  <line x1="215" y1="115" x2="246" y2="160" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Crane right -->
+  <rect x="700" y="180" width="5" height="420" fill="#64748b"/>
+  <rect x="680" y="175" width="45" height="7" fill="#94a3b8" rx="2"/>
+  <rect x="700" y="175" width="4" height="35" fill="#94a3b8"/>
+  <line x1="680" y1="175" x2="705" y2="215" stroke="#94a3b8" stroke-width="2.5"/>
+  <!-- Small buildings on skyline -->
+  <rect x="850" y="450" width="80" height="150" fill="#1e293b" rx="1"/>
+  <rect x="960" y="480" width="90" height="120" fill="#334155" rx="1"/>
+  <!-- Stars -->
+  <circle cx="100" cy="50" r="1.5" fill="white" opacity="0.7"/>
+  <circle cx="250" cy="30" r="1" fill="white" opacity="0.5"/>
+  <circle cx="400" cy="60" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="550" cy="25" r="1" fill="white" opacity="0.4"/>
+  <circle cx="700" cy="55" r="1.5" fill="white" opacity="0.7"/>
+  <circle cx="1050" cy="40" r="1" fill="white" opacity="0.5"/>
+  <circle cx="1150" cy="70" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="320" cy="40" r="1" fill="white" opacity="0.4"/>
+  <circle cx="820" cy="20" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="500" cy="70" r="1" fill="white" opacity="0.3"/>
+  <!-- Foreground silhouettes -->
+  <rect x="0" y="620" width="1200" height="180" fill="#0c0a09"/>
+  <rect x="0" y="610" width="1200" height="10" fill="#1c1917"/>
+  <!-- Scaffolding on building 2 -->
+  <line x1="295" y1="200" x2="295" y2="600" stroke="#fbbf24" stroke-width="2" opacity="0.3"/>
+  <line x1="445" y1="200" x2="445" y2="600" stroke="#fbbf24" stroke-width="2" opacity="0.3"/>
+  <line x1="295" y1="250" x2="445" y2="250" stroke="#fbbf24" stroke-width="1.5" opacity="0.2"/>
+  <line x1="295" y1="320" x2="445" y2="320" stroke="#fbbf24" stroke-width="1.5" opacity="0.2"/>
+  <line x1="295" y1="390" x2="445" y2="390" stroke="#fbbf24" stroke-width="1.5" opacity="0.2"/>
+  <line x1="295" y1="460" x2="445" y2="460" stroke="#fbbf24" stroke-width="1.5" opacity="0.2"/>
+  <line x1="295" y1="530" x2="445" y2="530" stroke="#fbbf24" stroke-width="1.5" opacity="0.2"/>
+  <!-- Construction vehicles -->
+  <rect x="520" y="590" width="60" height="25" fill="#292524" rx="3"/>
+  <circle cx="535" cy="620" r="10" fill="#1c1917" stroke="#44403c" stroke-width="1.5"/>
+  <circle cx="575" cy="620" r="10" fill="#1c1917" stroke="#44403c" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="0" y="580" width="1200" height="220" fill="#1c1917"/>
+  <rect x="0" y="570" width="1200" height="10" fill="#292524"/>
+  <!-- Floor -->
+  <rect x="0" y="570" width="1200" height="6" fill="#44403c"/>
+  <!-- Back wall -->
+  <rect x="300" y="200" width="600" height="370" fill="#292524" rx="2"/>
+  <rect x="310" y="210" width="580" height="350" fill="#334155" rx="1"/>
+  <!-- Window frame -->
+  <rect x="320" y="220" width="550" height="300" fill="#0f172a" rx="2"/>
+  <rect x="330" y="230" width="530" height="280" fill="#1e3a5f" opacity="0.5" rx="1"/>
+  <line x1="595" y1="230" x2="595" y2="510" stroke="#334155" stroke-width="3"/>
+  <line x1="330" y1="370" x2="860" y2="370" stroke="#334155" stroke-width="3"/>
+  <!-- Interior light glow -->
+  <ellipse cx="500" cy="350" rx="200" ry="120" fill="#fbbf24" opacity="0.04"/>
+  <!-- Modern furniture pieces -->
+  <rect x="350" y="430" width="120" height="50" fill="#1e293b" rx="4"/>
+  <rect x="350" y="430" width="120" height="8" fill="#475569" rx="2"/>
+  <rect x="730" y="440" width="100" height="40" fill="#1e293b" rx="3"/>
+  <rect x="730" y="440" width="100" height="6" fill="#475569" rx="2"/>
+  <!-- Potted plant -->
+  <rect x="850" y="460" width="30" height="30" fill="#44403c" rx="3"/>
+  <ellipse cx="865" cy="460" rx="15" ry="5" fill="#44403c"/>
+  <path d="M855 460 Q860 420 865 440 Q870 420 875 460" fill="#22c55e" opacity="0.6"/>
+  <circle cx="860" cy="430" r="8" fill="#22c55e" opacity="0.4"/>
+  <circle cx="870" cy="425" r="6" fill="#22c55e" opacity="0.3"/>
+  <!-- Ladder -->
+  <line x1="380" y1="290" x2="370" y2="530" stroke="#f59e0b" stroke-width="3" opacity="0.6"/>
+  <line x1="420" y1="290" x2="410" y2="530" stroke="#f59e0b" stroke-width="3" opacity="0.6"/>
+  <line x1="378" y1="320" x2="418" y2="320" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <line x1="377" y1="360" x2="417" y2="360" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <line x1="376" y1="400" x2="416" y2="400" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <line x1="375" y1="440" x2="415" y2="440" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <line x1="374" y1="480" x2="414" y2="480" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <!-- Paint roller -->
+  <rect x="470" y="300" width="8" height="80" fill="#64748b"/>
+  <rect x="462" y="295" width="24" height="12" fill="#f59e0b" rx="3"/>
+  <!-- Tool bucket -->
+  <path d="M520 480 L530 530 L590 530 L600 480 Z" fill="#ea580c" opacity="0.8"/>
+  <ellipse cx="560" cy="480" rx="41" ry="8" fill="#f59e0b"/>
+  <!-- Hammer -->
+  <rect x="640" y="290" width="6" height="70" fill="#94a3b8"/>
+  <rect x="628" y="285" width="30" height="12" fill="#64748b" rx="2"/>
+  <!-- Measuring tape -->
+  <circle cx="700" cy="300" r="15" fill="#f59e0b"/>
+  <circle cx="700" cy="300" r="10" fill="#fbbf24"/>
+  <circle cx="700" cy="300" r="2" fill="#ea580c"/>
+  <rect x="712" y="295" width="30" height="6" fill="#f59e0b" rx="1"/>
+  <!-- Drop cloth on floor -->
+  <ellipse cx="500" cy="560" rx="180" ry="10" fill="#64748b" opacity="0.2"/>
+  <!-- Paint splatter -->
+  <circle cx="450" cy="550" r="5" fill="#f59e0b" opacity="0.3"/>
+  <circle cx="520" cy="555" r="3" fill="#f59e0b" opacity="0.2"/>
+  <circle cx="480" cy="560" r="4" fill="#f59e0b" opacity="0.25"/>
+  <!-- Wall texture/renovation section -->
+  <rect x="600" y="240" width="80" height="60" fill="#475569" opacity="0.3" rx="2"/>
+  <rect x="605" y="245" width="70" height="5" fill="#64748b" opacity="0.3"/>
+  <rect x="605" y="260" width="70" height="5" fill="#64748b" opacity="0.3"/>
+  <!-- Blueprint on table -->
+  <rect x="750" y="410" width="100" height="70" fill="#1e3a5f" rx="2"/>
+  <rect x="755" y="415" width="90" height="60" fill="#2563eb" opacity="0.2" rx="1"/>
+  <line x1="755" y1="430" x2="845" y2="430" stroke="#60a5fa" stroke-width="0.5" opacity="0.4"/>
+  <line x1="755" y1="450" x2="845" y2="450" stroke="#60a5fa" stroke-width="0.5" opacity="0.4"/>
+  <line x1="755" y1="470" x2="845" y2="470" stroke="#60a5fa" stroke-width="0.5" opacity="0.4"/>
+</svg>

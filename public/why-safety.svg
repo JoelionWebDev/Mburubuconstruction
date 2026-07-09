@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="0" y="600" width="1200" height="200" fill="#1c1917"/>
+  <rect x="0" y="590" width="1200" height="10" fill="#292524"/>
+  <!-- Safety hard hat - large center -->
+  <ellipse cx="600" cy="320" rx="140" ry="35" fill="#f59e0b"/>
+  <path d="M460 320 Q460 200 600 200 Q740 200 740 320 Z" fill="#ea580c"/>
+  <ellipse cx="600" cy="200" rx="100" ry="20" fill="#fbbf24"/>
+  <rect x="460" y="290" width="280" height="30" fill="#c2410c" rx="3"/>
+  <rect x="460" y="315" width="280" height="15" fill="#c2410c" rx="2"/>
+  <ellipse cx="600" cy="315" rx="140" ry="15" fill="#d97706"/>
+  <!-- Hat brim highlight -->
+  <ellipse cx="600" cy="200" rx="80" ry="10" fill="#fbbf24" opacity="0.5"/>
+  <!-- Safety vest shape behind hat -->
+  <path d="M450 400 L480 600 L520 600 L540 500 L660 500 L680 600 L720 600 L750 400 Z" fill="#f59e0b" opacity="0.15"/>
+  <path d="M470 410 L495 580 L525 580 L545 490 L655 490 L675 580 L705 580 L730 410 Z" fill="#fbbf24" opacity="0.08"/>
+  <!-- Reflective stripes on vest -->
+  <rect x="480" y="450" width="240" height="8" fill="#fbbf24" opacity="0.2" rx="2"/>
+  <rect x="485" y="480" width="230" height="8" fill="#fbbf24" opacity="0.15" rx="2"/>
+  <rect x="490" y="530" width="220" height="8" fill="#fbbf24" opacity="0.1" rx="2"/>
+  <!-- Safety goggles -->
+  <g transform="translate(600, 460)">
+    <ellipse cx="-25" cy="0" rx="25" ry="18" fill="#0ea5e9" opacity="0.2" stroke="#94a3b8" stroke-width="2"/>
+    <ellipse cx="25" cy="0" rx="25" ry="18" fill="#0ea5e9" opacity="0.2" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="-50" y1="5" x2="-55" y2="0" stroke="#94a3b8" stroke-width="2.5"/>
+    <line x1="50" y1="5" x2="55" y2="0" stroke="#94a3b8" stroke-width="2.5"/>
+    <rect x="-5" y="-15" width="10" height="10" fill="none" stroke="#94a3b8" stroke-width="1.5" rx="2"/>
+  </g>
+  <!-- Safety gloves -->
+  <g transform="translate(200, 480)">
+    <rect x="0" y="0" width="25" height="45" fill="#f59e0b" rx="5"/>
+    <rect x="-3" y="-8" width="8" height="15" fill="#ea580c" rx="3"/>
+    <rect x="8" y="-10" width="8" height="15" fill="#ea580c" rx="3"/>
+    <rect x="19" y="-8" width="8" height="15" fill="#ea580c" rx="3"/>
+  </g>
+  <!-- Safety gloves right -->
+  <g transform="translate(975, 480)">
+    <rect x="0" y="0" width="25" height="45" fill="#f59e0b" rx="5"/>
+    <rect x="-3" y="-8" width="8" height="15" fill="#ea580c" rx="3"/>
+    <rect x="8" y="-10" width="8" height="15" fill="#ea580c" rx="3"/>
+    <rect x="19" y="-8" width="8" height="15" fill="#ea580c" rx="3"/>
+  </g>
+  <!-- Safety harness / belt -->
+  <rect x="530" y="500" width="140" height="20" fill="#ea580c" rx="5"/>
+  <rect x="530" y="530" width="140" height="5" fill="#c2410c"/>
+  <circle cx="545" cy="510" r="6" fill="#64748b"/>
+  <circle cx="655" cy="510" r="6" fill="#64748b"/>
+  <!-- Ear protection -->
+  <g transform="translate(600, 370)">
+    <rect x="-60" y="-10" width="25" height="30" fill="#f59e0b" rx="5"/>
+    <rect x="35" y="-10" width="25" height="30" fill="#f59e0b" rx="5"/>
+    <rect x="-55" y="-5" width="110" height="8" fill="#ea580c" rx="3"/>
+    <ellipse cx="-47" cy="5" rx="12" ry="18" fill="#fbbf24"/>
+    <ellipse cx="47" cy="5" rx="12" ry="18" fill="#fbbf24"/>
+  </g>
+  <!-- Safety boots -->
+  <g transform="translate(420, 550)">
+    <rect x="0" y="0" width="40" height="20" fill="#ea580c" rx="3"/>
+    <rect x="-5" y="5" width="50" height="15" fill="#c2410c" rx="3"/>
+    <rect x="-5" y="15" width="50" height="5" fill="#292524" rx="2"/>
+  </g>
+  <g transform="translate(740, 550)">
+    <rect x="0" y="0" width="40" height="20" fill="#ea580c" rx="3"/>
+    <rect x="-5" y="5" width="50" height="15" fill="#c2410c" rx="3"/>
+    <rect x="-5" y="15" width="50" height="5" fill="#292524" rx="2"/>
+  </g>
+  <!-- Fire extinguisher -->
+  <g transform="translate(850, 400)">
+    <rect x="0" y="10" width="20" height="50" fill="#ef4444" rx="4"/>
+    <rect x="-2" y="8" width="24" height="8" fill="#dc2626" rx="2"/>
+    <rect x="6" y="60" width="8" height="20" fill="#ef4444"/>
+    <rect x="4" y="62" width="12" height="4" fill="#dc2626" rx="1"/>
+    <rect x="5" y="5" width="10" height="8" fill="#64748b" rx="2"/>
+  </g>
+  <!-- First aid kit -->
+  <rect x="300" y="430" width="30" height="35" fill="white" rx="4"/>
+  <rect x="303" y="433" width="24" height="29" fill="#f8fafc" rx="3"/>
+  <circle cx="315" cy="448" r="5" fill="none" stroke="#ef4444" stroke-width="2"/>
+  <line x1="315" y1="444" x2="315" y2="452" stroke="#ef4444" stroke-width="2"/>
+  <line x1="311" y1="448" x2="319" y2="448" stroke="#ef4444" stroke-width="2"/>
+  <rect x="309" y="428" width="12" height="5" fill="#ef4444" rx="2"/>
+  <!-- Warning sign -->
+  <g transform="translate(150, 380)">
+    <polygon points="25,0 50,45 0,45" fill="#f59e0b"/>
+    <text x="25" y="32" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#1c1917">!</text>
+  </g>
+  <!-- Safety netting texture -->
+  <g stroke="#f59e0b" stroke-width="0.5" opacity="0.06">
+    <line x1="0" y1="650" x2="1200" y2="650"/>
+    <line x1="0" y1="700" x2="1200" y2="700"/>
+    <line x1="0" y1="750" x2="1200" y2="750"/>
+  </g>
+</svg>
