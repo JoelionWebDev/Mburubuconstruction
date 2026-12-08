@@ -89,6 +89,13 @@ const MburubuFooter = () => {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-slate-500 text-xs">
               &copy; {new Date().getFullYear()} Mburubu Construction. All rights reserved.
+              
+            </p>
+            <p className="text-slate-500 text-xs mt-1">
+            Website by{" "}
+              <a href="https://joetech360.ng" className="hover:text-amber-400 transition-colors">
+                Joetech
+              </a>
             </p>
             <div className="flex space-x-6">
               <Link href="/privacy" className="text-slate-500 hover:text-amber-400 text-xs transition-colors">Privacy Policy</Link>
